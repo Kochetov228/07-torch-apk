@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0C10</color>
+    <color name="surface">#151821</color>
+    <color name="surfaceHigh">#1F2430</color>
+    <color name="textPrimary">#F2F4F8</color>
+    <color name="textSecondary">#8A91A0</color>
+    <color name="amber">#FFC107</color>
+    <color name="amberDeep">#FF9E00</color>
+    <color name="onAmber">#201700</color>
+    <color name="white">#FFFFFF</color>
+    <color name="iconBg">#11131A</color>
+</resources>

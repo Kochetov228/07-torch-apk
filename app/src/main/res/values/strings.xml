@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Фонарь</string>
+
+    <string name="status_on">ВКЛЮЧЁН</string>
+    <string name="status_off">ВЫКЛЮЧЕН</string>
+    <string name="status_label">Состояние фонаря</string>
+
+    <string name="mode_title">Режим</string>
+    <string name="mode_constant">Постоянный</string>
+    <string name="mode_strobe">Стробоскоп</string>
+    <string name="mode_sos">SOS</string>
+
+    <string name="mode_constant_hint">Постоянный свет</string>
+    <string name="mode_strobe_hint">Стробоскоп · вспышка мигает</string>
+    <string name="mode_sos_hint">SOS · три точки, три тире, три точки</string>
+
+    <string name="frequency">Частота: %1$d Гц</string>
+    <string name="frequency_description">Частота стробоскопа</string>
+
+    <string name="lamp_button">Экран-лампа</string>
+    <string name="lamp_button_hint">Яркий белый экран вместо вспышки</string>
+    <string name="lamp_brightness">Яркость: %1$d%%</string>
+    <string name="lamp_close">Закрыть</string>
+    <string name="lamp_tap_hint">Тапните по экрану, чтобы показать или скрыть настройки</string>
+
+    <string name="flash_available">вспышка: есть</string>
+    <string name="flash_missing">вспышка не найдена</string>
+    <string name="flash_error">Не удалось включить вспышку</string>
+    <string name="permission_needed">Без доступа к камере вспышка не работает. Экран-лампа доступна всегда.</string>
+
+    <string name="widget_description">Фонарь: переключатель вспышки</string>
+    <string name="widget_hint">Виджет «Фонарь» на рабочем столе включает свет одним касанием</string>
+
+    <string name="power_on_desc">Выключить фонарь</string>
+    <string name="power_off_desc">Включить фонарь</string>
+</resources>
