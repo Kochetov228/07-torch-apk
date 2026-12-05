@@ -113,7 +113,7 @@ public final class TorchController {
             cameraManager.setTorchMode(cameraId, on);
             applyState(on);
             return true;
-        } catch (CameraAccessException | SecurityException | RuntimeException e) {
+        } catch (CameraAccessException | RuntimeException e) {
             return false;
         }
     }
